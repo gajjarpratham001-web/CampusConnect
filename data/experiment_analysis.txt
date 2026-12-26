@@ -1,0 +1,62 @@
+CAMPUSCONNECT - EXPERIMENTAL RESULTS ANALYSIS
+=============================================
+
+1. EXPERIMENT OVERVIEW
+
+Three team formation methods were evaluated:
+
+- Random baseline
+- Skills-only baseline
+- CampusConnect proposed algorithm
+
+All methods used the same synthetic student dataset,
+project requirements and maximum team size.
+
+2. OVERALL RESULTS
+
+       method  team_count  average_overall_score
+       Random          12                  80.70
+  Skills-only          12                  85.94
+CampusConnect          12                  98.07
+
+3. BEST-PERFORMING METHOD
+
+The highest average overall score was achieved by:
+
+CampusConnect
+
+Overall score: 98.07%
+
+4. CAMPUSCONNECT COMPARISON
+
+Compared with Random:
+17.37 percentage points difference.
+
+Compared with Skills-only:
+12.13 percentage points difference.
+
+5. INTERPRETATION
+
+The initial experiment indicates that CampusConnect
+achieved a higher average overall team quality score
+than both implemented baselines.
+
+This suggests that considering multiple student
+characteristics may improve team formation compared
+with random allocation or technical-skills-only grouping.
+
+6. LIMITATIONS
+
+- The experiment used synthetic student data.
+- The initial comparison used one random seed.
+- Results depend on the selected project requirements.
+- Availability measures aggregate weekly hours,
+  not overlapping schedules.
+- Further repeated experiments are recommended.
+
+7. CONCLUSION
+
+The initial experimental results are promising.
+Further experiments using different random seeds
+and additional datasets are needed before drawing
+strong conclusions about general performance.

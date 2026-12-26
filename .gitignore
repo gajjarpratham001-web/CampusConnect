@@ -1,0 +1,16 @@
+.venv/
+.venv313/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+
+*_backup.py
+*.db
+*.db-*
+.env.*
+.streamlit/secrets.toml
+exports/*.csv
+data/processed/

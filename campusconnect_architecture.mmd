@@ -1,0 +1,84 @@
+flowchart TB
+    %% Layer 1: Presentation Layer (Streamlit Frontend)
+    subgraph L1["1. Presentation Layer — Streamlit Web UI (app.py & .streamlit/config.toml)"]
+        direction LR
+        UI_CORE["Pages 1–7: Lecturer & Team Workspace<br/>1. Overview · 2. Student Management (CSV)<br/>3. Project Config · 4. Team Formation<br/>5. Team Evaluation · 6. Lecturer Review · 7. Exports"]
+        UI_AI["Page 8: AI Assistant (Copilot UI)<br/>• Gemini API Key & Model Selector<br/>• Preset Diagnostic Prompts<br/>• Multi-Turn Conversation History"]
+    end
+
+    %% Layer 2: API & LLM Integration Layers
+    subgraph L2["2. Service & API Gateway Layer"]
+        direction LR
+        subgraph API_BOX["FastAPI REST API (api/main.py — Port 8000)"]
+            direction TB
+            EP1["POST /api/v1/agents/student-data<br/>POST /api/v1/campusconnect/run"]
+            EP2["POST /api/v1/lecturer-review/move-student<br/>POST /api/v1/lecturer-review/save<br/>PATCH /api/v1/lecturer-review/{id}/status"]
+            EP3["POST /api/v1/results/save<br/>GET /api/v1/exports/projects/{id}/csv"]
+        end
+
+        subgraph LLM_BOX["LLM Service (core/llm_service.py & config.py)"]
+            direction TB
+            CTX["build_system_context()<br/>Injects Project Specs, Rosters & Metrics"]
+            ROUTER["ask_assistant() Multi-Model Router<br/>Gemini 2.5 Flash + Fallbacks & OpenAI"]
+            CTX --> ROUTER
+        end
+    end
+
+    %% External Cloud APIs
+    EXT_LLM(["External Cloud LLM APIs<br/>Google Gemini v1beta REST API<br/>& OpenAI Chat Completions API"])
+
+    %% Layer 3: Multi-Agent & Evaluation Engine
+    subgraph L3["3. Multi-Agent Orchestration & Algorithmic Engine (agents/ & evaluation/)"]
+        direction TB
+        COORD["Coordinator Agent (agents/coordinator.py)<br/>Pipeline Validation, Execution & Status Aggregation"]
+        A1["Agent 1: Student Data<br/>(student_data_agent.py)<br/>Schema & Value Validation"]
+        A2["Agent 2: Team Formation<br/>(team_formation_agent.py)<br/>Greedy + Hill Climbing (Obj = μ - λ·σ)"]
+        A3["Agent 3: Explanation & Eval<br/>(explanation_agent.py & evaluation/metrics.py)<br/>6 Weighted Metrics, Strengths & Gaps"]
+        A4["Agent 4: Lecturer Review<br/>(lecturer_review_agent.py)<br/>HITL Student Swaps & Size Checks"]
+
+        COORD --> A1
+        COORD --> A2
+        COORD --> A3
+        A1 -.-> A2 -.-> A3
+    end
+
+    %% Layer 4: Data Persistence & Exports
+    subgraph L4["4. Data Persistence & Export Layer (database/ & exports/)"]
+        direction LR
+        DB_CORE[("SQLite Core Tables<br/>(db.py & operations.py)<br/>students, projects, teams,<br/>team_members, evaluations")]
+        CSV_EXP["CSV Exporter<br/>(exports/csv_export.py)<br/>Downloadable Team Reports"]
+        DB_REV[("SQLite Review Audit Tables<br/>(review_schema.py & review_operations.py)<br/>lecturer_reviews, reviewed_teams,<br/>reviewed_team_members, reviewed_evaluations")]
+    end
+
+    %% Cross-Layer Connections
+    UI_CORE -->|"HTTP JSON (requests)"| API_BOX
+    UI_AI -->|"Direct Python Call"| CTX
+    ROUTER <-->|"HTTPS POST (JSON)"| EXT_LLM
+
+    EP1 --> COORD
+    EP2 --> A4
+    EP2 --> DB_REV
+    EP3 --> DB_CORE
+    EP3 --> CSV_EXP
+
+    A4 -.->|"Validates & Saves"| DB_REV
+    COORD -.->|"Ground-Truth Team Context"| CTX
+
+    %% High-contrast clean visual styling
+    classDef uiStyle fill:#EEF2FF,stroke:#4338CA,stroke-width:2px,color:#0F172A;
+    classDef apiStyle fill:#E0F2FE,stroke:#0369A1,stroke-width:2px,color:#0F172A;
+    classDef llmStyle fill:#FAF5FF,stroke:#6D28D9,stroke-width:2px,color:#0F172A;
+    classDef extStyle fill:#F3E8FF,stroke:#7E22CE,stroke-width:2px,stroke-dasharray: 5 5,color:#0F172A;
+    classDef coordStyle fill:#E0E7FF,stroke:#3730A3,stroke-width:3px,color:#0F172A;
+    classDef agentStyle fill:#ECFDF5,stroke:#047857,stroke-width:2px,color:#0F172A;
+    classDef hitlStyle fill:#FDF2F8,stroke:#BE185D,stroke-width:2px,color:#0F172A;
+    classDef dbStyle fill:#FEF3C7,stroke:#B45309,stroke-width:2px,color:#0F172A;
+
+    class UI_CORE,UI_AI uiStyle;
+    class EP1,EP2,EP3 apiStyle;
+    class CTX,ROUTER llmStyle;
+    class EXT_LLM extStyle;
+    class COORD coordStyle;
+    class A1,A2,A3 agentStyle;
+    class A4 hitlStyle;
+    class DB_CORE,DB_REV,CSV_EXP dbStyle;

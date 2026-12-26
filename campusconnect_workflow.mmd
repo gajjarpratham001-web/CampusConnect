@@ -1,0 +1,64 @@
+flowchart TD
+    subgraph S1["1. Inputs"]
+        P["Project Requirements\n(Essential Skills, Topics, Hours, Roles)"]
+        S["Student Cohort Data\n(Skills, Interests, Roles, Availability, Experience)"]
+    end
+
+    subgraph S2["2. Multi-Agent Pipeline"]
+        COORD["Coordinator Agent\n(Validation & Execution Flow)"]
+        A1["Agent 1: Student Data Agent\n• Schema & Type Validation\n• Standardisation & Sanity Checks"]
+        A2["Agent 2: Team Formation Agent\n• Phase A: Greedy Compatibility Sorting\n• Phase B: Best-Improvement Hill Climbing\n• Objective = Mean - λ * StdDev"]
+        A3["Agent 3: Evaluation & Explanation Agent\n• 6 Weighted Evaluation Metrics\n• Strengths, Weaknesses & Skill Gap Reports"]
+    end
+
+    subgraph S3["3. Metrics & Scoring"]
+        M1["Technical Skill Coverage (30%)"]
+        M2["Interest Alignment (20%)"]
+        M3["Role Diversity (15%)"]
+        M4["Experience Balance (15%)"]
+        M5["Availability Compatibility (10%)"]
+        M6["Non-Technical Diversity (10%)"]
+    end
+
+    subgraph S4["4. Human-In-The-Loop & Storage"]
+        A4["Agent 4: Lecturer Review Agent\n(Manual Swaps & Constraint Verification)"]
+        DB[("SQLite Database\n(campusconnect.db)\nSaved Review Audits & Allocations")]
+    end
+
+    subgraph S5["5. Decision-Support LLM Copilot"]
+        LLM["Google Gemini 2.5 Flash\n(Direct REST API Client with multi-turn memory)"]
+        CTX["Grounded Context Engine\n(Injects Project Topics, Team Rosters, Metric Breakdowns)"]
+        UI["Conversational UI (Page 8)\n• Score differences explanation\n• Swap recommendations\n• Risk & missing skill analysis"]
+    end
+
+    %% Workflow connections
+    P --> COORD
+    S --> COORD
+    COORD --> A1
+    A1 -->|Validated Cohort| A2
+    A2 -->|Optimised Teams| A3
+    A3 -.-> M1 & M2 & M3 & M4 & M5 & M6
+    A3 -->|Evaluated Rosters| A4
+    A4 -->|Approved Teams| DB
+
+    %% Copilot links
+    P -.-> CTX
+    A2 -.-> CTX
+    A3 -.-> CTX
+    CTX --> LLM
+    LLM <--> UI
+
+    %% High-contrast typography and distinct colored backgrounds
+    classDef inputStyle fill:#EEF2FF,stroke:#4338CA,stroke-width:2px,color:#0F172A;
+    classDef coordStyle fill:#E0E7FF,stroke:#3730A3,stroke-width:3px,color:#0F172A;
+    classDef agentStyle fill:#ECFDF5,stroke:#047857,stroke-width:2px,color:#0F172A;
+    classDef metricStyle fill:#FEF3C7,stroke:#B45309,stroke-width:2px,color:#0F172A;
+    classDef hitlStyle fill:#FDF2F8,stroke:#BE185D,stroke-width:2px,color:#0F172A;
+    classDef llmStyle fill:#FAF5FF,stroke:#6D28D9,stroke-width:2px,color:#0F172A;
+
+    class P,S inputStyle;
+    class COORD coordStyle;
+    class A1,A2,A3 agentStyle;
+    class M1,M2,M3,M4,M5,M6 metricStyle;
+    class A4,DB hitlStyle;
+    class LLM,CTX,UI llmStyle;

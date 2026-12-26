@@ -1,0 +1,4 @@
+method,team_count,average_overall_score,technical_skill_coverage,essential_skill_coverage,preferred_skill_coverage,interest_alignment,role_diversity,experience_balance,availability_compatibility,non_technical_skill_diversity
+Random,12,80.7,73.81,66.67,79.17,77.78,78.33,86.11,100,83.33
+Skills-only,12,85.94,88.1,88.89,87.5,77.78,75.0,94.44,100,85.42
+CampusConnect,12,98.07,95.24,91.67,97.92,100.0,96.67,100.0,100,100.0

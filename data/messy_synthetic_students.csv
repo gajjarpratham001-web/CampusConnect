@@ -1,0 +1,62 @@
+student_id,name,technical_skills,experience_level,interests,preferred_role,non_technical_skills,Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday
+S001,  Henry Brown  ,"Data Analysis, Machine Learning",Advanced,"Healthcare, Business, Cybersecurity",ML Developer,"Problem Solving, Leadership",3,0,0,0,1,1,4
+S002,Grace Taylor,"SQL, Pandas, Flask, Machine Learning, Python",beginner,"Web Development, Data Science",Database Developer,"Organisation, Teamwork",2,0,0,3,0,2,2
+S003,,"TensorFlow, Java, CSS, React, NumPy",Intermediate,"Healthcare, Artificial Intelligence, Finance",Team Leader,"Time Management, Creativity, Leadership",1,2,0,1,0,3,2
+S004,Olivia Shah,,Beginner,"Data Science, Web Development, Business",Team Leader,"Leadership, Creativity, Time Management, Critical Thinking",3,2,4,1,2,0,1
+S005,Ethan Patel,"Python, My SQL",Intermediate,"Machine Learning, Web Development",UI/UX Designer,"Time Management, Leadership, Critical Thinking, Problem Solving",2,1,1,4,4,2,4
+S006,Ava Taylor,"TensorFlow, Pandas, Java",Advanced,"Web Development, Education, Cybersecurity",ML Developer,"Leadership, Critical Thinking",0,3,3,4,3,4,2
+S007,Ella Hall,"MySQL, TensorFlow",Advanced,"Web Development, Machine Learning",Data Analyst,"Time Management, Communication, Teamwork",0,2,4,1,4,0,2
+S008,John Shah,"TensorFlow, C++, NumPy",Beginner,Healthcare,Researcher,"Time Management, Problem Solving",2,2,1,0,1,4,0
+S009,David Clark,"JavaScript, MySQL, Pandas",Beginner,"Data Science, Business",Data Analyst,"Teamwork, Critical Thinking, Creativity, Time Management",2,3,2,3,4,3,0
+S010,David Shah,"Flask, TensorFlow",Intermediate,Artificial Intelligence,Researcher,"Problem Solving, Communication",1,0,0,2,0,4,1
+S011,James Walker,"Data Analysis, Flask, React",Advanced,"Data Science, Healthcare",Frontend Developer,"Problem Solving, Organisation, Critical Thinking",0,3,2,3,3,3,0
+S012,Sarah Jones,"C++, React, Java, SQL",Beginner,"Web Development, Education",ML Developer,"Problem Solving, Creativity",1,2,3,1,0,3,4
+S013,Henry Walker,"Java, C++",Intermediate,"Machine Learning, Data Science",Database Developer,"Teamwork, Problem Solving",3,0,1,3,0,3,2
+S014,Isabella Hall,"JavaScript, SQL, Machine Learning, React, Python",Beginner,Machine Learning,Frontend Developer,"Communication, Time Management, Teamwork, Critical Thinking",4,4,1,0,4,0,1
+S015,Ella Lewis,"CSS, Java, Flask",Beginner,Education,Database Developer,"Communication, Creativity",4,4,4,2,2,1,2
+S016,Ethan Wilson,"Pandas, HTML, C++, Java",Intermediate,"Healthcare, Business, Cybersecurity",Database Developer,"Critical Thinking, Creativity",1,4,2,1,2,0,1
+S017,Olivia Thomas,"Flask, C++, MySQL, TensorFlow",Advanced,Web Development,Data Analyst,"Creativity, Time Management",2,0,0,4,1,2,2
+S018,Leo Shah,"MySQL, NumPy, Machine Learning",Advanced,"Education, Cybersecurity, Artificial Intelligence",UI/UX Designer,"Critical Thinking, Teamwork, Communication, Time Management",0,2,1,2,1,3,4
+S019,Grace Smith,"Java, Data Analysis",Beginner,"Business, Web Development",Data Analyst,"Communication, Organisation",3,1,0,2,2,0,2
+S020,Ella Brown,"C++, TensorFlow, CSS, Flask",Beginner,"Artificial Intelligence, Web Development",Researcher,"Teamwork, Leadership, Organisation, Time Management",2,3,1,2,1,0,3
+S021,Sophia Taylor,"HTML, Machine Learning, C++, SQL, Data Analysis",Beginner,"Cybersecurity, Healthcare",Database Developer,"Problem Solving, Critical Thinking",2,2,4,3,4,2,0
+S022,Olivia White,"Python, Java, Flask, CSS",Advanced,"Healthcare, Education, Cybersecurity",Data Analyst,"Time Management, Problem Solving, Creativity",1,2,0,3,0,4,4
+S023,Ava Jones,"MySQL, HTML",Advanced,"Cybersecurity, Education, Web Development",Backend Developer,"Time Management, Critical Thinking, Communication, Teamwork",3,2,4,1,1,3,3
+S024,Chloe White,"CSS, TensorFlow, Python, Machine Learning",Advanced,"Finance, Machine Learning, Data Science",Team Leader,"Problem Solving, Critical Thinking, Creativity",3,1,4,3,1,0,2
+S025,David Lewis,"MySQL, Machine Learning, SQL",Advanced,Data Science,UI/UX Designer,"Teamwork, Communication",3,4,0,3,3,4,1
+S026,Amelia Jones,"JavaScript, MySQL, Data Analysis",Beginner,"Data Science, Web Development",Researcher,"Leadership, Organisation",4,3,0,4,1,0,3
+S027,Ella Walker,"C++, Pandas, Flask, Data Analysis",Intermediate,Machine Learning,Researcher,"Organisation, Critical Thinking, Creativity, Problem Solving",3,2,1,2,4,3,1
+S028,David Hall,"SQL, Machine Learning, HTML, C++",Beginner,"Web Development, Data Science",Data Analyst,"Leadership, Critical Thinking, Organisation, Time Management",0,3,3,2,4,3,3
+S029,Isabella Jones,"React, C++",Intermediate,"Education, Business",Researcher,"Organisation, Problem Solving, Communication, Teamwork",4,4,4,1,3,1,2
+S030,Alex Jones,"MySQL, NumPy, C++, CSS",Beginner,"Business, Artificial Intelligence, Data Science",ML Developer,"Teamwork, Organisation, Problem Solving, Leadership",4,4,0,0,3,1,3
+S031,Daniel Jones,"SQL, Pandas, HTML, C++",Beginner,"Healthcare, Machine Learning",Data Analyst,"Creativity, Organisation, Problem Solving",0,4,0,2,1,0,0
+S032,James Lewis,"Flask, JavaScript",Intermediate,"Healthcare, Data Science, Machine Learning",Frontend Developer,"Teamwork, Problem Solving",2,2,1,4,4,0,1
+S033,Ryan Smith,"Flask, MySQL, CSS, C++",Advanced,Cybersecurity,Team Leader,"Problem Solving, Communication, Creativity, Leadership",4,0,4,0,2,4,3
+S034,David Walker,"Python, React, CSS, Pandas",Intermediate,"Machine Learning, Web Development, Data Science",Database Developer,"Organisation, Teamwork",1,4,2,4,4,3,3
+S035,Noah Lewis,"React, Java, Machine Learning",Intermediate,"Education, Finance, Artificial Intelligence",Database Developer,"Problem Solving, Organisation, Critical Thinking",3,2,1,3,1,2,2
+S036,Chloe Hall,"TensorFlow, Python, NumPy, SQL",Intermediate,"Machine Learning, Data Science",Data Analyst,"Problem Solving, Time Management",3,3,3,0,0,2,1
+S037,Mia Green,"Pandas, TensorFlow, React, HTML",Advanced,"Cybersecurity, Business",Backend Developer,"Time Management, Teamwork, Critical Thinking",2,1,0,1,2,0,4
+S038,James Taylor,"Machine Learning, Data Analysis, Flask, TensorFlow, C++",Beginner,"Data Science, Finance",Database Developer,"Leadership, Organisation, Critical Thinking",1,2,0,4,1,2,0
+S039,Leo Wilson,"Java, React, Python, Flask, Machine Learning",Advanced,Artificial Intelligence,ML Developer,"Critical Thinking, Problem Solving, Teamwork",2,3,0,0,3,3,0
+S040,John Wilson,"Java, SQL, NumPy, TensorFlow",Advanced,"Machine Learning, Business",Frontend Developer,"Problem Solving, Organisation, Creativity",2,4,3,2,4,4,0
+S041,James Green,"Machine Learning, MySQL, Java",Intermediate,"Healthcare, Web Development, Artificial Intelligence",Database Developer,"Problem Solving, Leadership",3,3,4,3,2,0,1
+S042,Leo Lewis,"Java, MySQL, SQL, Machine Learning, React",Advanced,Web Development,Database Developer,"Problem Solving, Critical Thinking, Communication, Creativity",2,1,0,0,1,2,4
+S043,Lucas Brown,"Data Analysis, Machine Learning, NumPy, CSS, React",Advanced,Education,ML Developer,"Critical Thinking, Problem Solving, Communication, Creativity",2,4,2,0,0,1,4
+S044,Ella Lewis,"Flask, Python, C++, JavaScript",Intermediate,"Education, Machine Learning, Artificial Intelligence",UI/UX Designer,"Critical Thinking, Teamwork, Leadership",3,2,3,2,2,0,1
+S045,Leo Thomas,"MySQL, CSS, C++, TensorFlow",Beginner,"Cybersecurity, Finance",Data Analyst,"Critical Thinking, Communication",0,3,4,0,4,3,3
+S046,Liam Shah,"MySQL, Pandas, C++, Python, SQL",Intermediate,"Machine Learning, Healthcare, Artificial Intelligence",Frontend Developer,"Teamwork, Critical Thinking, Problem Solving",4,1,1,2,4,0,4
+S047,Sophia Lewis,"Pandas, Java",Beginner,"Cybersecurity, Education, Machine Learning",Backend Developer,"Teamwork, Problem Solving, Time Management, Critical Thinking",3,3,1,3,4,1,3
+S048,David Patel,"HTML, C++, TensorFlow, Machine Learning, Python",Intermediate,"Machine Learning, Web Development, Data Science",Team Leader,"Creativity, Organisation, Critical Thinking",4,3,2,2,4,4,3
+S049,James Hall,"Flask, CSS, SQL",Beginner,"Education, Business",Researcher,"Communication, Teamwork, Time Management",1,3,0,1,4,4,2
+S050,Emma Walker,"Python, Data Analysis, JavaScript, CSS, MySQL",Beginner,"Finance, Education",Frontend Developer,"Leadership, Problem Solving",0,2,4,3,2,3,4
+S051,Sophia Green,"SQL, Data Analysis, Java, CSS",Intermediate,Cybersecurity,Backend Developer,"Leadership, Problem Solving",0,0,2,0,2,2,2
+S052,Sophia Walker,"Flask, MySQL, C++, JavaScript, Data Analysis",Advanced,"Data Science, Machine Learning",ML Developer,"Leadership, Creativity",4,1,1,3,2,3,2
+S053,Lucas Young,"MySQL, TensorFlow, JavaScript, Java",Advanced,"Education, Cybersecurity, Data Science",Team Leader,"Time Management, Creativity, Teamwork",2,1,3,3,0,1,3
+S054,Ryan Patel,"Python, React, MySQL, CSS",Intermediate,"Artificial Intelligence, Machine Learning, Education",Backend Developer,"Communication, Creativity, Time Management",2,1,4,2,1,1,4
+S055,Henry Brown,"Machine Learning, C++",Advanced,"Web Development, Healthcare, Business",Database Developer,"Communication, Creativity, Teamwork",2,3,1,1,1,4,2
+S056,Olivia Patel,"C++, Machine Learning, Data Analysis, HTML, Java",Advanced,"Education, Finance, Artificial Intelligence",Database Developer,"Leadership, Critical Thinking, Organisation",3,0,2,4,0,3,2
+S057,Ryan Jones,"Java, MySQL, SQL, Pandas",Intermediate,Healthcare,Researcher,"Time Management, Creativity",3,2,3,0,1,0,0
+S058,Emma Brown,"NumPy, TensorFlow, JavaScript",Beginner,"Business, Education, Cybersecurity",Team Leader,"Critical Thinking, Teamwork, Time Management",1,3,0,3,4,3,2
+S059,James Thomas,"SQL, React, HTML, Java, MySQL",Beginner,"Data Science, Healthcare",Backend Developer,"Time Management, Communication, Problem Solving",3,0,1,4,0,0,2
+S060,Ryan Taylor,"React, C++",Advanced,"Web Development, Artificial Intelligence",ML Developer,"Problem Solving, Creativity, Leadership, Time Management",2,1,1,4,2,1,0
+S006,Ava Taylor,"TensorFlow, Pandas, Java",Advanced,"Web Development, Education, Cybersecurity",ML Developer,"Leadership, Critical Thinking",0,3,3,4,3,4,2

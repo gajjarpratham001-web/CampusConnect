@@ -1,0 +1,9 @@
+student_id,name,technical_skills,experience_level
+S001, Alex ," python , SQL ",Intermediate
+S002,Sarah,"javascript, HTML",beginner
+S003,David,"Python, ML",Advanced
+S003,David,"Python, ML",Advanced
+S004,Emma,,Intermediate
+S005,John,"Java, My SQL",INTERMEDIATE
+S006,,"Python, CSS",Beginner
+S007,Michael,"JS, python",Expert
